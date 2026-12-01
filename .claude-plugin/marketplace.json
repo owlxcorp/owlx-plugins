@@ -1,0 +1,14 @@
+{
+  "name": "owlx",
+  "owner": {
+    "name": "OwlX Inc."
+  },
+  "plugins": [
+    {
+      "name": "owlx",
+      "source": "./claude",
+      "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes."
+    }
+  ],
+  "description": "Give your AI assistant the tools to investigate IT issues, explain what it finds, and act with your permission."
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "owlx",
+  "displayName": "OwlX",
+  "version": "1.0.0",
+  "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Which computers can I support in OwlX, and which are online?",
+    "My laptop is slow. Help me find it and check CPU and memory use.",
+    "Help me inspect an error in an app window and explain what to try next."
+  ],
+  "author": {
+    "name": "OwlX Inc.",
+    "url": "https://owlx.com"
+  },
+  "homepage": "https://connect.owlx.com/mcp/index.html",
+  "license": "Proprietary",
+  "keywords": [
+    "owlx",
+    "it-support",
+    "diagnostics",
+    "computer-use",
+    "mcp"
+  ]
+}

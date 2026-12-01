@@ -1,0 +1,18 @@
+{
+  "name": "owlx",
+  "version": "1.0.0",
+  "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes.",
+  "author": {
+    "name": "OwlX Inc.",
+    "url": "https://owlx.com"
+  },
+  "homepage": "https://owlx.com",
+  "keywords": [
+    "IT",
+    "remote support",
+    "diagnostics",
+    "computer use"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://owlx.com/privacy"
+}

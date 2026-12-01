@@ -1,0 +1,21 @@
+{
+  "kind": "owlx-connector-handoff",
+  "schemaVersion": 1,
+  "nativeMarketplaceManifest": false,
+  "name": "OwlX",
+  "logo": "./assets/icon.png",
+  "description": "Connect your AI assistant to OwlX to work through IT issues from the first question to a fix. If a user reports a slow laptop, ask your assistant to find it by name, check CPU and memory use, and explain what the readings suggest. If the next step is in an app, your assistant can view the window and interact with its controls on supported computers.\n\nMSPs and internal IT teams can use OwlX with enrolled Windows, macOS, and Linux devices. Your assistant can access only the organizations, devices, and actions your account is authorized to use. Device support and organization policy determine which tools are available. Actions that require human approval wait for that approval.\n\nSign in with Microsoft using your OwlX account. You\u2019ll need an applicable OwlX plan, access to an enrolled device, and your own AI subscription.",
+  "serverUrl": "https://api.owlx.com/mcp",
+  "transport": "streamable-http",
+  "authentication": {
+    "type": "oauth2",
+    "registration": "dynamic",
+    "scope": "access_as_user",
+    "protectedResourceMetadata": "https://api.owlx.com/.well-known/oauth-protected-resource/mcp",
+    "authorizationServerMetadata": "https://api.owlx.com/.well-known/oauth-authorization-server"
+  },
+  "setupUrl": "https://grok.com/connectors",
+  "documentationUrl": "https://connect.owlx.com/mcp/index.html#grok",
+  "publicationStatus": "Prepared for provider review; public marketplace submission format not documented in the official sources checked on 2026-11-11.",
+  "oneLiner": "Give your AI assistant the tools to investigate IT issues, explain what it finds, and act with your permission."
+}
