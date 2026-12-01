@@ -21,7 +21,12 @@ MCP endpoint: `https://api.owlx.com/mcp`. Use native OAuth discovery and Microso
 - `openai/`: OpenAI plugin manifest and MCP configuration.
 - `claude/`: Claude plugin; the root marketplace catalog references this folder.
 - `antigravity/`: Google Antigravity plugin and MCP configuration.
-- `grok/`: Provider handoff with listing copy and artwork.
+- `grok/`: Grok web / Grok Bot connector handoff with listing copy and artwork.
+- `grok-build/`: Native Grok Build plugin with a hosted HTTP MCP connection.
+
+## Grok publication
+
+Grok web and Grok Bot use the [connector submission form](https://grok.com/marketplace/submit-a-plugin), which accepts the MCP URL directly. As of December 1, 2026, the form labels Grok web listings coming soon. The connector submission is being prepared and has not been submitted. Grok Build uses a separate [official catalog PR](https://github.com/xai-org/plugin-marketplace/blob/main/CONTRIBUTING.md) pinned to a public commit and the `grok-build` directory. No Grok listing or client qualification is implied by this source publication.
 
 ## Claude Code installation
 

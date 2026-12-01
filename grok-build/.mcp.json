@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "owlx": {
+      "type": "http",
+      "url": "https://api.owlx.com/mcp"
+    }
+  }
+}

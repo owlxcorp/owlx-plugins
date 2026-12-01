@@ -1,0 +1,12 @@
+{
+  "name": "owlx",
+  "version": "1.0.0",
+  "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes.",
+  "author": {"name": "OwlX Inc.", "url": "https://owlx.com"},
+  "homepage": "https://owlx.com",
+  "repository": "https://github.com/owlxcorp/owlx-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["owlx", "owlx mcp", "owlx support"],
+  "logo": "assets/icon.png",
+  "mcpServers": "./.mcp.json"
+}
