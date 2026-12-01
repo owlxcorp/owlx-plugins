@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "owlx",
   "displayName": "OwlX",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

@@ -52,12 +52,12 @@ private input for credentials; never put passwords, tokens or PINs into chat.
 
 [Connection guide](https://connect.owlx.com/mcp/index.html) ·
 [Troubleshooting](https://connect.owlx.com/mcp/index.html#troubleshooting) ·
+[Privacy policy](https://connect.owlx.com/legal/privacy) ·
 [Service terms](https://connect.owlx.com/legal/remote)
 
 ## Publication status
 
 Prepared for review; not a published or approved directory listing. Production
 OAuth and device support must be qualified for the intended client. Platform
-administration MCP tools are temporarily unavailable. Public privacy-policy
-availability, reviewer access and the provider review remain publication requirements.
+administration MCP tools are temporarily unavailable. Reviewer access and the provider review remain publication requirements.
 Proposed review cases are not evidence that the scenarios have been executed.

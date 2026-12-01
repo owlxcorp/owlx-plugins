@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "owlx",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect your AI assistant to OwlX to diagnose device issues and carry out authorized fixes.",
   "author": {
     "name": "OwlX Inc.",
@@ -30,7 +30,7 @@
         ],
         "websiteURL": "https://owlx.com",
         "supportURL": "https://connect.owlx.com/mcp/index.html#troubleshooting",
-        "privacyPolicyURL": "https://owlx.com/privacy",
+        "privacyPolicyURL": "https://connect.owlx.com/legal/privacy",
         "termsOfServiceURL": "https://connect.owlx.com/legal/remote",
         "defaultPrompt": [
           "Which computers can I support in OwlX, and which are online?",

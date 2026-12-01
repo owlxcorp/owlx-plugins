@@ -14,7 +14,7 @@ Sign in with Microsoft using your OwlX account. You’ll need an applicable OwlX
 
 MCP endpoint: `https://api.owlx.com/mcp`. Use native OAuth discovery and Microsoft sign-in.
 
-[Connection guide](https://connect.owlx.com/mcp/index.html) · [Support](https://connect.owlx.com/mcp/index.html#troubleshooting)
+[Connection guide](https://connect.owlx.com/mcp/index.html) · [Support](https://connect.owlx.com/mcp/index.html#troubleshooting) · [Privacy policy](https://connect.owlx.com/legal/privacy)
 
 ## Packages
 
