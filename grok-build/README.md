@@ -33,7 +33,7 @@ The package does not grant access to any computer by itself.
   well-known OAuth metadata on `https://api.owlx.com`.
 - Microsoft sign-in: the Microsoft identity provider advertised by OwlX's OAuth
   authorization flow. No password or token is bundled in this plugin.
-- Documentation, privacy, and support: `https://connect.owlx.com`; corporate
+- Documentation, privacy, and support: `https://remote.owlx.com`; corporate
   website: `https://owlx.com`.
 
 Device diagnostics, screen content, and permitted actions can involve personal
@@ -49,9 +49,9 @@ Grok web and Grok Bot use a separate connector submission and review process.
 
 ## Help and license
 
-[Connection guide](https://connect.owlx.com/mcp/index.html) ·
-[Troubleshooting](https://connect.owlx.com/mcp/index.html#troubleshooting) ·
-[Privacy policy](https://connect.owlx.com/legal/privacy) ·
-[Service terms](https://connect.owlx.com/legal/remote)
+[Connection guide](https://remote.owlx.com/mcp/index.html) ·
+[Troubleshooting](https://remote.owlx.com/mcp/index.html#troubleshooting) ·
+[Privacy policy](https://remote.owlx.com/legal/privacy) ·
+[Service terms](https://remote.owlx.com/legal/remote)
 
 Copyright 2026 OwlX Inc. Distributed under the [OwlX plugin distribution license](LICENSE).

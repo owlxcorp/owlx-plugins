@@ -15,8 +15,8 @@
     "authorizationServerMetadata": "https://api.owlx.com/.well-known/oauth-authorization-server"
   },
   "setupUrl": "https://grok.com/connectors",
-  "documentationUrl": "https://connect.owlx.com/mcp/index.html#grok",
+  "documentationUrl": "https://remote.owlx.com/mcp/index.html#grok",
   "publicationStatus": "Prepared for provider review; public marketplace submission format not documented in the official sources checked on 2026-11-11.",
   "oneLiner": "Give your AI assistant the tools to investigate IT issues, explain what it finds, and act with your permission.",
-  "privacyPolicyUrl": "https://connect.owlx.com/legal/privacy"
+  "privacyPolicyUrl": "https://remote.owlx.com/legal/privacy"
 }

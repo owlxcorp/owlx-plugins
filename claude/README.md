@@ -50,10 +50,10 @@ private input for credentials; never put passwords, tokens or PINs into chat.
 
 ## Help
 
-[Connection guide](https://connect.owlx.com/mcp/index.html) ·
-[Troubleshooting](https://connect.owlx.com/mcp/index.html#troubleshooting) ·
-[Privacy policy](https://connect.owlx.com/legal/privacy) ·
-[Service terms](https://connect.owlx.com/legal/remote)
+[Connection guide](https://remote.owlx.com/mcp/index.html) ·
+[Troubleshooting](https://remote.owlx.com/mcp/index.html#troubleshooting) ·
+[Privacy policy](https://remote.owlx.com/legal/privacy) ·
+[Service terms](https://remote.owlx.com/legal/remote)
 
 ## Publication status
 
